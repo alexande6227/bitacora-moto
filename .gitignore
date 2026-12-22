@@ -1,0 +1,4 @@
+# Los respaldos tienen datos personales: nunca publicarlos
+bitacora-moto-*.json
+registros-*.csv
+.env
